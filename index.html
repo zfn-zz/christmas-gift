@@ -321,7 +321,7 @@ const fabricReady=startFabric()
 performance.mark('started')
 const buffers=new Map()
 assets.ambience={}
-const packs=[["scene-2b3a39323a99.bin",8368941,[["winterSky","image/jpeg",0,6313595],["whiteOakN","image/jpeg",6313595,1573505],["leaf","image/jpeg",7887100,481841]]],["scene-f3d6f3183e9b.bin",8378105,[["loom","gzip",0,6019136],["openRoom","gzip",6019136,2358969]]],["scene-36715c1b6367.bin",8387214,[["fused","gzip",0,5815579],["whiteOak","image/jpeg",5815579,2537257],["plankN","image/jpeg",8352836,34378]]],["scene-24be4326fb4d.bin",8367893,[["pathEarth","image/jpeg",0,4722246],["rindRelief","gzip",4722246,2949314],["rime","gzip",7671560,696333]]],["scene-bed27bd1546c.bin",8371442,[["forest","image/jpeg",0,4036951],["grove","gzip",4036951,2844501],["boles","gzip",6881452,1489990]]],["scene-99a077182ede.bin",8372194,[["bin","gzip",0,2451236],["room","gzip",2451236,2341386],["meadowN","image/jpeg",4792622,1466049],["weaveN","image/jpeg",6258671,1427381],["wax","image/jpeg",7686052,686142]]],["scene-82c3abeca733.bin",8371265,[["pathGrainN","image/jpeg",0,1416394],["snowN","image/jpeg",1416394,1081858],["canopyN","image/jpeg",2498252,1068270],["meadowArmN","image/jpeg",3566522,1010081],["shelves","gzip",4576603,997658],["canopy","image/jpeg",5574261,939956],["openLamp","gzip",6514217,896894],["hideN","image/jpeg",7411111,863280],["seatLight","gzip",8274391,96874]]],["scene-9c0fd70cc849.bin",8378354,[["pathArmN","image/jpeg",0,848546],["grass","image/jpeg",848546,799547],["warm","gzip",1648093,791826],["rindN","image/jpeg",2439919,735042],["plank","image/jpeg",3174961,611641],["clad","image/jpeg",3786602,570668],["oak","image/jpeg",4357270,540700],["cladN","image/jpeg",4897970,516860],["moss","image/jpeg",5414830,508051],["leaves","audio",5922881,504620],["hide","image/jpeg",6427501,503348],["weave","image/jpeg",6930849,451929],["logs","audio",7382778,448748],["rind","image/jpeg",7831526,392453],["deskLight","gzip",8223979,154375]]],["scene-7c4d5d536a87.bin",4650707,[["leafOcclusion","gzip",0,366699],["eaves","audio",366699,336620],["snow","image/jpeg",703319,325497],["fernBlade","image/jpeg",1028816,315705],["glass","audio",1344521,288620],["feetLight","gzip",1633141,268341],["fernMaskN","image/jpeg",1901482,246038],["snow","audio",2147520,245684],["rock","image/jpeg",2393204,245368],["cloth","gzip",2638572,244323],["cornerLight","gzip",2882895,233007],["petalLamp","gzip",3115902,151640],["mapleLamp","gzip",3267542,150733],["leafN","image/jpeg",3418275,144985],["snowDepthN","image/jpeg",3563260,143888],["tint","gzip",3707148,138929],["openColor","gzip",3846077,136465],["seatFlux","gzip",3982542,134781],["cladArmN","image/jpeg",4117323,126038],["rollers","gzip",4243361,77051],["bark","image/jpeg",4320412,72625],["cotton","image/jpeg",4393037,66566],["cottonN","image/jpeg",4459603,66341],["veins","gzip",4525944,53671],["oakN","image/jpeg",4579615,46472],["wood","audio",4626087,24620]]]]
+const packs=[["scene-2b3a39323a99.bin",8368941,[["winterSky","image/jpeg",0,6313595],["whiteOakN","image/jpeg",6313595,1573505],["leaf","image/jpeg",7887100,481841]]],["scene-f3d6f3183e9b.bin",8378105,[["loom","gzip",0,6019136],["openRoom","gzip",6019136,2358969]]],["scene-36715c1b6367.bin",8387214,[["fused","gzip",0,5815579],["whiteOak","image/jpeg",5815579,2537257],["plankN","image/jpeg",8352836,34378]]],["scene-24be4326fb4d.bin",8367893,[["pathEarth","image/jpeg",0,4722246],["rindRelief","gzip",4722246,2949314],["rime","gzip",7671560,696333]]],["scene-bed27bd1546c.bin",8371442,[["forest","image/jpeg",0,4036951],["grove","gzip",4036951,2844501],["boles","gzip",6881452,1489990]]],["scene-99a077182ede.bin",8372194,[["bin","gzip",0,2451236],["room","gzip",2451236,2341386],["meadowN","image/jpeg",4792622,1466049],["weaveN","image/jpeg",6258671,1427381],["wax","image/jpeg",7686052,686142]]],["scene-82c3abeca733.bin",8371265,[["pathGrainN","image/jpeg",0,1416394],["snowN","image/jpeg",1416394,1081858],["canopyN","image/jpeg",2498252,1068270],["meadowArmN","image/jpeg",3566522,1010081],["shelves","gzip",4576603,997658],["canopy","image/jpeg",5574261,939956],["openLamp","gzip",6514217,896894],["hideN","image/jpeg",7411111,863280],["seatLight","gzip",8274391,96874]]],["scene-9c0fd70cc849.bin",8378354,[["pathArmN","image/jpeg",0,848546],["grass","image/jpeg",848546,799547],["warm","gzip",1648093,791826],["rindN","image/jpeg",2439919,735042],["plank","image/jpeg",3174961,611641],["clad","image/jpeg",3786602,570668],["oak","image/jpeg",4357270,540700],["cladN","image/jpeg",4897970,516860],["moss","image/jpeg",5414830,508051],["leaves","audio",5922881,504620],["hide","image/jpeg",6427501,503348],["weave","image/jpeg",6930849,451929],["logs","audio",7382778,448748],["rind","image/jpeg",7831526,392453],["deskLight","gzip",8223979,154375]]],["scene-b8f10d185528.bin",4650707,[["leafOcclusion","gzip",0,366699],["eaves","audio",366699,336620],["snow","image/jpeg",703319,325497],["fernBlade","image/jpeg",1028816,315705],["glass","audio",1344521,288620],["feetLight","gzip",1633141,268341],["fernMaskN","image/jpeg",1901482,246038],["snow","audio",2147520,245684],["rock","image/jpeg",2393204,245368],["cloth","gzip",2638572,244323],["cornerLight","gzip",2882895,233007],["petalLamp","gzip",3115902,151640],["mapleLamp","gzip",3267542,150733],["leafN","image/jpeg",3418275,144985],["snowDepthN","image/jpeg",3563260,143888],["tint","gzip",3707148,138929],["openColor","gzip",3846077,136465],["seatFlux","gzip",3982542,134781],["cladArmN","image/jpeg",4117323,126038],["rollers","gzip",4243361,77051],["bark","image/jpeg",4320412,72625],["cotton","image/jpeg",4393037,66566],["cottonN","image/jpeg",4459603,66341],["veins","gzip",4525944,53671],["oakN","image/jpeg",4579615,46472],["wood","audio",4626087,24620]]]]
 let loaded=0
 await Promise.all(packs.map(async ([path,n,items])=>{
  const res=await fetch('./'+path)
@@ -10279,32 +10279,6 @@ post.add(new T.Mesh(new T.PlaneGeometry(2,2),new T.ShaderMaterial({uniforms:para
  uniform mat4 wideMatrix;
  uniform highp sampler3D eddies;
  uniform float time;
- // Trace only the small volume above the coffee, up to the visible surface.
- float vapour(vec3 hit){
-  vec3 eye0=eye[3].xyz;
-  vec3 p=eye0-vec3(-1.919,1.622,.837),dir=normalize(hit-eye0);
-  vec3 a=(vec3(-.078,-.154,0.)-p)/dir,b=(vec3(.105,.154,.265)-p)/dir;
-  vec3 lo=min(a,b),hi=max(a,b);
-  float nearT=max(0.,max(lo.x,max(lo.y,lo.z)));
-  float farT=min(length(hit-eye0),min(hi.x,min(hi.y,hi.z)));
-  if(nearT>=farT)return 0.;
-  float d=(farT-nearT)/24.,fog=0.;
-  for(int i=0;i<24;i++){
-   vec3 q=p+(nearT+(float(i)+.5)*d)*dir;
-   float side=1.;
-   float z=q.z,t=time*.73;
-   vec3 m=vec3(q.xy,z-t*.118)+side*vec3(0.,.38,.16);
-   vec3 n=texture(eddies,m*.41+vec3(.006*t,0.,0.)).xyz-.5;
-   vec3 w=texture(eddies,m*1.15+n*.026+vec3(0.,.011*t,0.)).xyz-.5;
-   q.xy+=n.xy*(.037+.242*z)+w.yz*.017;
-   q.x-=z*.161;
-   float strength=smoothstep(.006,.044,z)*(1.-smoothstep(.052,.202,z));
-   float band=length(q.xy)+w.x*.007;
-   float shape=exp(-186.*abs(band-.013))*exp(-754.*band*band);
-   fog+=strength*shape*(.71+.29*side)*smoothstep(-.31,.34,n.z+.61*w.x);
-  }
-  return fog*d;
- }
  uniform highp sampler3D winterField;
  // Distant haze uses the actual precomputed transmittance of this stand.
  // Only integrate the outdoor part of a ray, never through an intervening wall.
@@ -10762,10 +10736,8 @@ vec3 wetGlass(vec3 col,vec3 world,out float fluid){
    vec3 p=(eye*vec4(pc,1.)).xyz;
    float flowing=0.;
    if(climate.z>.5&&snowMode<.5)c=wetGlass(c,p,flowing);
-   float mist=vapour(p);
-   c=mix(c,vec3(.985,.878,.727),clamp(9.3*mist,0.,.126));
-   // The stove, iron rim and logs participate in the same temporal resolve as the shelves.
-   float consistent=(1.-smoothstep(.00001,.0006,mist))*(1.-min(1.,1.45*flowing));
+   // Steam is a display layer. It must never reset history on the window or cup.
+   float consistent=1.-min(1.,1.45*flowing);
    if(movingHistory>.0){
     // Leave the opaque scene stable. Only water actually in motion is reactive.
     float viewThrough=step(0.,(p.x+2.61)*(-2.61-eye[3].x));
@@ -10812,6 +10784,32 @@ display.add(new T.Mesh(new T.PlaneGeometry(2,2),new T.ShaderMaterial({
  uniform mat4 proj,eye;
  uniform highp sampler3D eddies;
  uniform float time;
+ // Trace only the small volume above the coffee, up to the visible surface.
+ float vapour(vec3 hit){
+  vec3 eye0=eye[3].xyz;
+  vec3 p=eye0-vec3(-1.919,1.622,.837),dir=normalize(hit-eye0);
+  vec3 a=(vec3(-.078,-.154,0.)-p)/dir,b=(vec3(.105,.154,.265)-p)/dir;
+  vec3 lo=min(a,b),hi=max(a,b);
+  float nearT=max(0.,max(lo.x,max(lo.y,lo.z)));
+  float farT=min(length(hit-eye0),min(hi.x,min(hi.y,hi.z)));
+  if(nearT>=farT)return 0.;
+  float d=(farT-nearT)/24.,fog=0.;
+  for(int i=0;i<24;i++){
+   vec3 q=p+(nearT+(float(i)+.5)*d)*dir;
+   float side=1.;
+   float z=q.z,t=time*.38;
+   vec3 m=vec3(q.xy,z-t*.118)+side*vec3(0.,.38,.16);
+   vec3 n=texture(eddies,m*.41+vec3(.006*t,0.,0.)).xyz-.5;
+   vec3 w=texture(eddies,m*1.15+n*.026+vec3(0.,.011*t,0.)).xyz-.5;
+   q.xy+=n.xy*(.037+.242*z)+w.yz*.017;
+   q.x-=z*.161;
+   float strength=smoothstep(.006,.044,z)*(1.-smoothstep(.052,.202,z));
+   float band=length(q.xy)+w.x*.007;
+   float shape=exp(-186.*abs(band-.013))*exp(-754.*band*band);
+   fog+=strength*shape*(.71+.29*side)*smoothstep(-.31,.34,n.z+.61*w.x);
+  }
+  return fog*d;
+ }
  // Fire follows a rising velocity field. Each ribbon has a distinct fuel
  // source and a retarded phase, so the base and tip never change in sync.
  float tongue(vec3 q,vec2 root,vec2 axis,float width,float reach,float phase){
@@ -10913,13 +10911,12 @@ display.add(new T.Mesh(new T.PlaneGeometry(2,2),new T.ShaderMaterial({
    vec3 contrast=abs(band)/(.017+color+around);
    vec3 gain=.056+.251*(1.-smoothstep(vec3(.074),vec3(.349),contrast));
    color+=(1.-.91*coverage)*gain*clamp(band,-.28*color,.28*color);
-   // The unjittered display ray stops at the current opaque depth. Only the
-   // emitting gas is animated here, outside history and edge sharpening.
-   if(climate.w>.5){
-     vec3 viewRay=(proj*vec4(v*2.-1.,0.,1.)).xyz;
-     vec3 hit=(eye*vec4(viewRay*(surface.a/-viewRay.z),1.)).xyz;
-     color+=burnWood(hit);
-   }
+   // Animate both volumes after resolving the stable, opaque background.
+   vec3 viewRay=(proj*vec4(v*2.-1.,0.,1.)).xyz;
+   vec3 hit=(eye*vec4(viewRay*(surface.a/-viewRay.z),1.)).xyz;
+   float steam=1.-exp(-2.8*vapour(hit));
+   color=mix(color,vec3(.985,.878,.727),min(.045,steam));
+   if(climate.w>.5)color+=burnWood(hit);
    gl_FragColor=vec4(color,1.);
    #include <tonemapping_fragment>
    #include <colorspace_fragment>
@@ -13669,9 +13666,26 @@ const ambience=(()=>{
   if(saved!==null&&/^([0-9]{1,2}|100)$/.test(saved))hearth.value=saved
  }catch{} // file: storage can be unavailable.
  showHearth()
- hearth.oninput=()=>{showHearth();next=0;update()}
- hearth.onchange=()=>{try{localStorage.setItem(hearthKey,hearth.value)}catch{}}
- let ctx,master,tracks,enabled=false,chosen=false,quietTimer,next=0,nextWood=0
+ // Keep the control independent of the position mixer and the frame clock.
+ function fireGain(){
+  const x=hearth.valueAsNumber/100
+  return x*(1+4*x*x)
+ }
+ function fade(param,value,duration){
+  const now=ctx.currentTime,from=param.value
+  param.cancelScheduledValues(now)
+  param.setValueAtTime(from,now)
+  param.linearRampToValueAtTime(value,now+duration)
+ }
+ hearth.oninput=()=>{
+  showHearth()
+  if(hearth.valueAsNumber>0&&volume>0&&(!enabled||ctx?.state!=='running')){
+   chosen=enabled=true;indicator();sync()
+  }
+  if(hearthBus)fade(hearthBus.gain,fireGain(),.035)
+ }
+ hearth.onchange=()=>{hearth.oninput();if(!volume)note("请先调高环境总音量");try{localStorage.setItem(hearthKey,hearth.value)}catch{}}
+ let ctx,master,hearthBus,tracks,enabled=false,chosen=false,quietTimer,next=0,nextWood=0
  let volume=28
  try{
   const saved=localStorage.getItem(storageKey)
@@ -13699,7 +13713,7 @@ const ambience=(()=>{
   filter.type='lowpass';filter.Q.value=-3;filter.frequency.value=2100
   src.buffer=b;src.loop=true;src.loopStart=(start+n)/b.sampleRate;src.loopEnd=end/b.sampleRate
   level.gain.value=0
-  src.connect(level).connect(filter).connect(pan).connect(master)
+  src.connect(level).connect(filter).connect(pan).connect(key==='logs'?hearthBus:master)
   src.start(0,src.loopStart)
   return {level:level.gain,pan:pan.pan,tone:filter.frequency}
  }
@@ -13713,32 +13727,38 @@ const ambience=(()=>{
   const opening=slide/(1+.38*Math.hypot(windowX,y+2.26))
   const air=outside+(1-outside)*opening
   const {x:season,y:night,w:lit}=climate.value
-  const rain=Number(rainfall.visible),snowing=Number(flurry.visible)
+  const snowing=snowMode.value,rain=Number(climate.value.z>0&&!snowing)
   const byGlass=1/(1+.32*(windowX*windowX+windowY*windowY))
   const panePan=(windowX*sin(yaw)-windowY*cos(yaw))/Math.hypot(windowX,windowY,1.5)
   const [glass,logs,leaves,eaves,wood,snowfall]=tracks
   // Keep the reading positions close in loudness. Air and glass change timbre more than level.
   const hush=night?.8:1
   function mix(track,gain,hz,pan){
+   if(!gain){
+    if(!track.silent)fade(track.level,0,.12)
+    track.silent=true
+    return
+   }
+   if(track.silent)track.level.cancelScheduledValues(t)
+   track.silent=false
    track.level.setTargetAtTime(hush*gain,t,track===logs?.13:.52)
    track.tone.setTargetAtTime(hz,t,.39)
    track.pan.setTargetAtTime(pan,t,.32)
   }
   mix(glass,rain*(.133+.104*byGlass)*(1-.7*outside),2050+900*byGlass,.23*panePan)
   mix(eaves,rain*(.144+.091*air),1560+1840*air,-.12*panePan)
-  mix(snowfall,snowing*(.157+.066*byGlass+.035*air),2440+1500*air,.13*panePan)
-  const fireLevel=hearth.valueAsNumber/100
-  mix(logs,lit*fireLevel*(.041+.052/(1+.18*d*d))*(1-outside*(.96-.5*opening)),1850-850*outside,.31*(dx*sin(yaw)-dy*cos(yaw))/max(1,d))
-  const breeze=[.058,.067,.053,.026][season]*(1-.34*rain)*(1-.31*Number(flurry.visible))
+  mix(snowfall,snowing*(.099+.029*byGlass+.031*air),1250+510*air,.13*panePan)
+  mix(logs,lit*(.041+.052/(1+.18*d*d))*(1-outside*(.96-.5*opening)),1850-850*outside,.31*(dx*sin(yaw)-dy*cos(yaw))/max(1,d))
+  const breeze=[.058,.067,.053,.026][season]*(1-.34*rain)*(1-snowing)
   mix(leaves,breeze*(1+1.38*air),1450+2650*air,.12*sin(t*.13)-.08*panePan)
   if(!nextWood)nextWood=t+28
   if(t>nextWood){
    nextWood=t+48+Math.random()*57
-   if(!outside&&(!lit||fireLevel>0)){
+   if(!outside&&(!lit||fireGain()>0)){
     const tick=ctx.createBufferSource(),level=ctx.createGain()
     tick.buffer=wood;tick.playbackRate.value=.88+.2*Math.random()
-    level.gain.value=hush*.009*(lit?fireLevel:1)
-    tick.connect(level).connect(master)
+    level.gain.value=hush*.009
+    tick.connect(level).connect(lit?hearthBus:master)
     tick.start(0,Math.floor(Math.random()*3),.5)
    }
   }
@@ -13747,7 +13767,7 @@ const ambience=(()=>{
   console.error('环境音加载失败',err)
   enabled=false;indicator();note('环境音未能开启，请点击扬声器重试')
   if(ctx)ctx.close()
-  ctx=master=tracks=null;next=nextWood=0
+  ctx=master=hearthBus=tracks=null;next=nextWood=0
  }
  function sync(){
   clearTimeout(quietTimer)
@@ -13761,6 +13781,7 @@ const ambience=(()=>{
    if(!ctx){
     ctx=new AudioContext()
     master=ctx.createGain();master.gain.value=0;master.connect(ctx.destination)
+    hearthBus=ctx.createGain();hearthBus.gain.value=fireGain();hearthBus.connect(master)
     Promise.all(['glass','logs','leaves','eaves','wood','snow'].map(decode)).then(pair=>{tracks=pair;update()}).catch(failed)
    }
    if(ctx.state!=='running')ctx.resume().then(update).catch(failed)
